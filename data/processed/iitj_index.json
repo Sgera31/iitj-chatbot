@@ -1,0 +1,177 @@
+{
+  "doc_name": "IIT Jammu Official Website — Complete Knowledge Base",
+  "doc_description": "Complete knowledge base for IIT Jammu (Indian Institute of Technology Jammu, India). Covers programs, admissions, fees, scholarships, faculty, research, campus, placements, contacts, and all departments. Built from official website + curated seed data.",
+  "source_url": "https://www.iitjammu.ac.in",
+  "last_updated": "2026-04-13",
+  "total_nodes": 21,
+  "structure": [
+    {
+      "node_id": "0014",
+      "title": "About IIT Jammu",
+      "summary": "IIT Jammu About IIT Jammu. Covers: Director and Leadership, About IIT Jammu. 2 sub-sections.",
+      "text": "Category: About IIT Jammu. Contains 2 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0010",
+          "title": "Director and Leadership",
+          "summary": "Research: Distributed systems, cybersecurity, computer networks. Email: director@iitjammu.ac.in Phone: +91-191-257-0066 Other leadership: Dean Academics, Dean Research, Dean Student Affairs, Dean Faculty Affairs, Registrar.",
+          "text": "Director of IIT Jammu: Prof. Manoj Singh Gaur.\nQualification: Ph.D from IIT Kanpur.\nResearch: Distributed systems, cybersecurity, computer networks.\nEmail: director@iitjammu.ac.in\nPhone: +91-191-257-0066\nOther leadership: Dean Academics, Dean Research, Dean Student Affairs, Dean Faculty Affairs, Registrar.\nGoverned by: Board of Governors (apex), Senate (academic), Finance Committee.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        },
+        {
+          "node_id": "0012",
+          "title": "About IIT Jammu",
+          "summary": "Indian Institute of Technology Jammu (IIT Jammu) established 2016 by Act of Parliament. Permanent campus at Jagti, Nagrota, Jammu - 181221.",
+          "text": "Indian Institute of Technology Jammu (IIT Jammu) established 2016 by Act of Parliament. One of the new IITs under Ministry of Education, Government of India. Mentored by IIT Delhi. Permanent campus at Jagti, Nagrota, Jammu - 181221. 250+ acres campus. Institute of National Importance. Students: 4900+. Faculty: 150+. NIRF Rank: 51-75 (2024). 12 academic departments: CSE, EE, ME, CE, CHE, Mathematics, Physics, Chemistry, HSS, Materials Engineering, Biosciences & Bioengineering, Interdisciplinary Studies.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0015",
+      "title": "Academic Programs",
+      "summary": "IIT Jammu Academic Programs. Covers: B.Tech Programs and Seat Matrix. 1 sub-sections.",
+      "text": "Category: Academic Programs. Contains 1 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0005",
+          "title": "B.Tech Programs and Seat Matrix",
+          "summary": "Electrical Engineering (EE) — 75 seats 3. Mechanical Engineering (ME) — 75 seats 4.",
+          "text": "IIT Jammu B.Tech programs (4-year, JEE Advanced):\n1. Computer Science & Engineering (CSE) — 75 seats\n2. Electrical Engineering (EE) — 75 seats\n3. Mechanical Engineering (ME) — 75 seats\n4. Civil Engineering (CE) — 50 seats\n5. Chemical Engineering (CHE) — 30 seats\n6. Mathematics & Computing (M&C) — 40 seats\n7. Engineering Physics (EP) — 20 seats\nTotal: 365 seats per year. 20% supernumerary seats for girl candidates.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0016",
+      "title": "Admissions",
+      "summary": "IIT Jammu Admissions. Covers: B.Tech Admission via JEE Advanced and JoSAA, M.Tech Admission via GATE, Ph.D Admission. 3 sub-sections.",
+      "text": "Category: Admissions. Contains 3 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0006",
+          "title": "B.Tech Admission via JEE Advanced and JoSAA",
+          "summary": "B.Tech admission at IIT Jammu: Step 1: Clear JEE Advanced (conducted by IITs annually, usually in June). Step 3: Seat allotment based on JEE Advanced rank + category.",
+          "text": "B.Tech admission at IIT Jammu:\nStep 1: Clear JEE Advanced (conducted by IITs annually, usually in June).\nStep 2: Register on JoSAA (josaa.nic.in) and fill branch preferences.\nStep 3: Seat allotment based on JEE Advanced rank + category.\nStep 4: Accept allotted seat and pay acceptance fee.\nStep 5: Report to campus with documents.\nReservations: OBC-NCL 27%, SC 15%, ST 7.5%, EWS 10%, PwD 5%.\nApproximate General category closing ranks: CSE 2500-3500, EE 4000-5500, ME 5000-7000, CE 8000-11000, M&C 3500-5000.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        },
+        {
+          "node_id": "0007",
+          "title": "M.Tech Admission via GATE",
+          "summary": "Stipend: Teaching Assistantship Rs 12,400/month for GATE-qualified students. 11 M.Tech specializations available across departments.",
+          "text": "M.Tech admission at IIT Jammu:\nRequirement: Valid GATE score (no cutoff published; relative ranking used).\nProcess: Apply online → shortlist by GATE score → written test/interview at IITJ.\nStipend: Teaching Assistantship Rs 12,400/month for GATE-qualified students.\nSponsored: Minimum 2 years work experience, employer-sponsored, GATE not required.\nEligibility: B.E./B.Tech with 60% marks (55% for SC/ST).\n11 M.Tech specializations available across departments.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        },
+        {
+          "node_id": "0008",
+          "title": "Ph.D Admission",
+          "summary": "Fellowship: Institute fellowship Rs 31,000/month (JRF), Rs 35,000/month (SRF). PMRF available: Rs 70,000-80,000/month for exceptional scholars.",
+          "text": "Ph.D admission at IIT Jammu:\nTwo sessions: January and August, rolling admissions.\nEligibility: M.Tech/M.E./M.Sc/B.Tech (for direct PhD) with 60% marks.\nSelection: Written test + interview at IIT Jammu campus.\nFellowship: Institute fellowship Rs 31,000/month (JRF), Rs 35,000/month (SRF).\nPMRF available: Rs 70,000-80,000/month for exceptional scholars.\nForeign nationals: Separate admissions portal.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0017",
+      "title": "Fee Structure",
+      "summary": "IIT Jammu Fee Structure. Covers: B.Tech Fee Structure 2024-25, M.Tech and Ph.D Fee Structure, Hostel and Mess Charges. 3 sub-sections.",
+      "text": "Category: Fee Structure. Contains 3 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0001",
+          "title": "B.Tech Fee Structure 2024-25",
+          "summary": "IIT Jammu B.Tech Fee Structure 2024-25: General/OBC-NCL/EWS: Tuition Fee Rs 1,00,000 per semester + Exam Rs 400 + Registration/Gymkhana/Medical/Library Rs 11,320 = Total Rs 1,51,720 per year. SC/ST/PwD: Tuition fee fully waived, pay only Rs 51,720…",
+          "text": "IIT Jammu B.Tech Fee Structure 2024-25:\nGeneral/OBC-NCL/EWS: Tuition Fee Rs 1,00,000 per semester + Exam Rs 400 + Registration/Gymkhana/Medical/Library Rs 11,320 = Total Rs 1,51,720 per year.\nSC/ST/PwD: Tuition fee fully waived, pay only Rs 51,720 per year.\nOne-time at admission: Caution Deposit Rs 5,000 (refundable) + Security Rs 2,500 + Library Security Rs 1,000 + Gymkhana Rs 2,000 = Rs 10,500.\nNote: Fees revised periodically. Check official website for latest.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        },
+        {
+          "node_id": "0002",
+          "title": "M.Tech and Ph.D Fee Structure",
+          "summary": "M.Tech fee at IIT Jammu: General/OBC-NCL: Rs 1,03,220 total (tuition Rs 50,000/semester). Ph.D fee: General Rs 86,580 per year; SC/ST: tuition waived.",
+          "text": "M.Tech fee at IIT Jammu: General/OBC-NCL: Rs 1,03,220 total (tuition Rs 50,000/semester). SC/ST/PwD: Rs 3,220 total (tuition waived). GATE-qualified: Teaching Assistantship stipend Rs 12,400 per month.\nPh.D fee: General Rs 86,580 per year; SC/ST: tuition waived.\nPh.D Fellowships: PMRF Rs 70,000-80,000/month; Institute Fellowship JRF Rs 31,000/month, SRF Rs 35,000/month.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        },
+        {
+          "node_id": "0003",
+          "title": "Hostel and Mess Charges",
+          "summary": "IIT Jammu Hostel charges: Single occupancy: Rs 60,230 per year. Mess charges: Rs 3,200-3,500 per month (veg and non-veg options).",
+          "text": "IIT Jammu Hostel charges:\nSingle occupancy: Rs 60,230 per year.\nDouble occupancy: Rs 41,320 per year.\nMess charges: Rs 3,200-3,500 per month (veg and non-veg options).\nAll hostels have 24/7 Wi-Fi (1 Gbps), laundry, common room, study area.\nBoys: 9 hostels. Girls: 2 hostels.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0018",
+      "title": "Scholarships & Financial Aid",
+      "summary": "IIT Jammu Scholarships & Financial Aid. Covers: MCM and Other Scholarships. 1 sub-sections.",
+      "text": "Category: Scholarships & Financial Aid. Contains 1 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0004",
+          "title": "MCM and Other Scholarships",
+          "summary": "Scholarships at IIT Jammu: 1) Merit-cum-Means (MCM): Full tuition waiver + Rs 1,000/month pocket money. 3) IITJ Need-Based: Up to Rs 50,000/year for economically weaker sections.",
+          "text": "Scholarships at IIT Jammu:\n1) Merit-cum-Means (MCM): Full tuition waiver + Rs 1,000/month pocket money. Eligibility: family income below Rs 4.5 lakh/year AND CGPA >= 6.0. About 25% of students eligible.\n2) SC/ST Free Studentship: Full tuition fee automatically waived.\n3) IITJ Need-Based: Up to Rs 50,000/year for economically weaker sections.\n4) PMRF: Rs 70,000-80,000/month for outstanding PhD scholars.\n5) External: INSPIRE, CSIR-SRF, UGC-JRF, GATE-TA also available.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0019",
+      "title": "Placements",
+      "summary": "IIT Jammu Placements. Covers: Placement Statistics 2023-24. 1 sub-sections.",
+      "text": "Category: Placements. Contains 1 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0009",
+          "title": "Placement Statistics 2023-24",
+          "summary": "IIT Jammu Placement Statistics 2023-24: Students placed: 320+ Highest CTC: Rs 1.09 Crore per annum Average CTC: Rs 16.4 LPA Median CTC: Rs 12.8 LPA Companies visited: 120+ PPO rate: 35% Branch-wise average: CSE Rs 22.4 LPA, M&C Rs 20.2 LPA, EE Rs 17.",
+          "text": "IIT Jammu Placement Statistics 2023-24:\nStudents placed: 320+\nHighest CTC: Rs 1.09 Crore per annum\nAverage CTC: Rs 16.4 LPA\nMedian CTC: Rs 12.8 LPA\nCompanies visited: 120+\nPPO rate: ~35%\nBranch-wise average: CSE Rs 22.4 LPA, M&C Rs 20.2 LPA, EE Rs 17.1 LPA, ME Rs 13.5 LPA, CHE Rs 12.0 LPA, CE Rs 11.8 LPA.\nTop recruiters: Google, Microsoft, Amazon, Samsung, Qualcomm, Flipkart, Goldman Sachs, JP Morgan, Intel, Adobe, Cisco, TCS, Infosys, L&T, DRDO, ISRO.",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0020",
+      "title": "Campus & Facilities",
+      "summary": "IIT Jammu Campus & Facilities. Covers: Campus Location and Infrastructure. 1 sub-sections.",
+      "text": "Category: Campus & Facilities. Contains 1 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0011",
+          "title": "Campus Location and Infrastructure",
+          "summary": "IIT Jammu Permanent Campus: Jagti, P.O. Internet: 1 Gbps Wi-Fi across campus (NKN connected).",
+          "text": "IIT Jammu Permanent Campus: Jagti, P.O. Nagrota, Jammu - 181221, J&K.\nArea: 250+ acres.\nEstablished: 2016 by Act of Parliament. Mentored by IIT Delhi.\nDistance: 18 km from Jammu city, 20 km from Jammu Airport, 18 km from Railway Station.\nFacilities: 11 hostels, Central Library (40,000+ books), Medical Centre, Sports complex (cricket, football, basketball, volleyball, badminton, TT, gym), SBI bank branch + ATM, canteen, cafeteria.\nInternet: 1 Gbps Wi-Fi across campus (NKN connected).\nPhone: +91-191-257-0066. Email: info@iitjammu.ac.in. Website: iitjammu.ac.in",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "node_id": "0021",
+      "title": "Contact & Administration",
+      "summary": "IIT Jammu Contact & Administration. Covers: Contact Details. 1 sub-sections.",
+      "text": "Category: Contact & Administration. Contains 1 pages of information.",
+      "nodes": [
+        {
+          "node_id": "0013",
+          "title": "Contact Details",
+          "summary": "Nagrota, Jammu - 181221, Jammu & Kashmir, India. Main Phone: +91-191-257-0066 Email: info@iitjammu.ac.in Website: https://www.iitjammu.ac.in Director: director@iitjammu.ac.in Admissions: admissions@iitjammu.ac.in Placements:…",
+          "text": "IIT Jammu Contact Information:\nAddress: Jagti, P.O. Nagrota, Jammu - 181221, Jammu & Kashmir, India.\nMain Phone: +91-191-257-0066\nEmail: info@iitjammu.ac.in\nWebsite: https://www.iitjammu.ac.in\nDirector: director@iitjammu.ac.in\nAdmissions: admissions@iitjammu.ac.in\nPlacements: placements@iitjammu.ac.in\nDean Academics: dean.academics@iitjammu.ac.in\nDean Research: dean.research@iitjammu.ac.in\nRegistrar: registrar@iitjammu.ac.in\nChief Warden: chiefwarden@iitjammu.ac.in",
+          "source": "hardcoded_seed",
+          "nodes": []
+        }
+      ]
+    }
+  ]
+}
